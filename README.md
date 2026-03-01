@@ -13,19 +13,18 @@ To minimize the impact of communicable diseases through data-driven foresight. F
 ### Dynamic Intelligence Stream
 Monitoring real-time health signals with temporal progression and outbreak trends.
 
-![Dynamic Intelligence Stream](screenshots/verify_sidebar_fix_1772380414931.webp)
+![Dynamic Intelligence Stream]
 
 ### National Outbreak Map
 Geospatial visualization of risk tiers (Low, High, Critical) across Indian districts.
 
-![Outbreak Map](screenshots/verify_theme_visual_fix_1772379867673.webp)
+![Outbreak Map]
 
 ### Premium Dark Mode
 Modern, responsive design with full theme support for low-light environments.
 
-![Landing Page Dark Mode](screenshots/landing_page_dark_mode_1772379748207.png)
+![Landing Page Dark Mode]
 
----
 
 ## 🛠️ Technology Stack
 
