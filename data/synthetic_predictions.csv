@@ -1,0 +1,701 @@
+state,district,disease,predicted_risk_score,risk_tier,date
+Andhra Pradesh,Alluri Sitharama Raju,Cholera,0.5268707031060026,High,2025-12-28
+Andhra Pradesh,Alluri Sitharama Raju,Dengue,0.21035866735006248,Moderate,2025-12-28
+Andhra Pradesh,Alluri Sitharama Raju,Influenza,0.2587201591076862,Moderate,2025-12-28
+Andhra Pradesh,Alluri Sitharama Raju,Malaria,0.3924220181346405,Moderate,2025-12-28
+Andhra Pradesh,Alluri Sitharama Raju,Typhoid,0.27169859139385966,Moderate,2025-12-28
+Andhra Pradesh,Anakapalli,Cholera,0.325082901575931,Moderate,2025-12-28
+Andhra Pradesh,Anakapalli,Dengue,0.4720027102927945,Moderate,2025-12-28
+Andhra Pradesh,Anakapalli,Influenza,0.24533148861236598,Moderate,2025-12-28
+Andhra Pradesh,Anakapalli,Malaria,0.2588415928943626,Moderate,2025-12-28
+Andhra Pradesh,Anakapalli,Typhoid,0.3496061021608804,Moderate,2025-12-28
+Andhra Pradesh,Anantapur,Cholera,0.1560706868038782,Low,2025-12-28
+Andhra Pradesh,Anantapur,Dengue,0.2664623459581661,Moderate,2025-12-28
+Andhra Pradesh,Anantapur,Influenza,0.31858936424553697,Moderate,2025-12-28
+Andhra Pradesh,Anantapur,Malaria,0.5772739051817075,High,2025-12-28
+Andhra Pradesh,Anantapur,Typhoid,0.6955932887782865,High,2025-12-28
+Andhra Pradesh,Bapatla,Cholera,0.10948551351840155,Low,2025-12-28
+Andhra Pradesh,Bapatla,Dengue,0.3519758599533408,Moderate,2025-12-28
+Andhra Pradesh,Bapatla,Influenza,0.25919463649203467,Moderate,2025-12-28
+Andhra Pradesh,Bapatla,Malaria,0.25924207778551667,Moderate,2025-12-28
+Andhra Pradesh,Bapatla,Typhoid,0.14949092136869568,Low,2025-12-28
+Andhra Pradesh,Chittoor,Cholera,0.2264865831104896,Moderate,2025-12-28
+Andhra Pradesh,Chittoor,Dengue,0.267639981449866,Moderate,2025-12-28
+Andhra Pradesh,Chittoor,Influenza,0.3453906618744811,Moderate,2025-12-28
+Andhra Pradesh,Chittoor,Malaria,0.11518084928665016,Low,2025-12-28
+Andhra Pradesh,Chittoor,Typhoid,0.1444703963794959,Low,2025-12-28
+Andhra Pradesh,East Godavari,Cholera,0.1962216933166689,Low,2025-12-28
+Andhra Pradesh,East Godavari,Dengue,0.11223554702357717,Low,2025-12-28
+Andhra Pradesh,East Godavari,Influenza,0.2996569701302557,Moderate,2025-12-28
+Andhra Pradesh,East Godavari,Malaria,0.2623988873870814,Moderate,2025-12-28
+Andhra Pradesh,East Godavari,Typhoid,0.6378339604573968,High,2025-12-28
+Andhra Pradesh,Eluru,Cholera,0.3560518671152383,Moderate,2025-12-28
+Andhra Pradesh,Eluru,Dengue,0.28116876424597315,Moderate,2025-12-28
+Andhra Pradesh,Eluru,Influenza,0.11655685687755492,Low,2025-12-28
+Andhra Pradesh,Eluru,Malaria,0.10953893847885748,Low,2025-12-28
+Andhra Pradesh,Eluru,Typhoid,0.12008631314840484,Low,2025-12-28
+Andhra Pradesh,Guntur,Cholera,0.11211817156920643,Low,2025-12-28
+Andhra Pradesh,Guntur,Dengue,0.2639560275946229,Moderate,2025-12-28
+Andhra Pradesh,Guntur,Influenza,0.38572113766975147,Moderate,2025-12-28
+Andhra Pradesh,Guntur,Malaria,0.25607744385593817,Moderate,2025-12-28
+Andhra Pradesh,Guntur,Typhoid,0.2899702981357404,Moderate,2025-12-28
+Andhra Pradesh,Kadapa,Cholera,0.2562650621143372,Moderate,2025-12-28
+Andhra Pradesh,Kadapa,Dengue,0.47651834089341194,Moderate,2025-12-28
+Andhra Pradesh,Kadapa,Influenza,0.10987035356579733,Low,2025-12-28
+Andhra Pradesh,Kadapa,Malaria,0.18594571589034933,Low,2025-12-28
+Andhra Pradesh,Kadapa,Typhoid,0.5788044816172467,High,2025-12-28
+Andhra Pradesh,Kakinada,Cholera,0.12206852457223143,Low,2025-12-28
+Andhra Pradesh,Kakinada,Dengue,0.3112962934393125,Moderate,2025-12-28
+Andhra Pradesh,Kakinada,Influenza,0.5171144969934753,High,2025-12-28
+Andhra Pradesh,Kakinada,Malaria,0.5268149275263309,High,2025-12-28
+Andhra Pradesh,Kakinada,Typhoid,0.12770536722695616,Low,2025-12-28
+Andhra Pradesh,Konaseema,Cholera,0.642206775626877,High,2025-12-28
+Andhra Pradesh,Konaseema,Dengue,0.3036934961521425,Moderate,2025-12-28
+Andhra Pradesh,Konaseema,Influenza,0.23796828825556093,Moderate,2025-12-28
+Andhra Pradesh,Konaseema,Malaria,0.11670192856492483,Low,2025-12-28
+Andhra Pradesh,Konaseema,Typhoid,0.15282780043572233,Low,2025-12-28
+Andhra Pradesh,Krishna,Cholera,0.27115572130385157,Moderate,2025-12-28
+Andhra Pradesh,Krishna,Dengue,0.1377580199718093,Low,2025-12-28
+Andhra Pradesh,Krishna,Influenza,0.11852892457162063,Low,2025-12-28
+Andhra Pradesh,Krishna,Malaria,0.4939626069948656,Moderate,2025-12-28
+Andhra Pradesh,Krishna,Typhoid,0.12253168817519916,Low,2025-12-28
+Andhra Pradesh,Kurnool,Cholera,0.29071586951954104,Moderate,2025-12-28
+Andhra Pradesh,Kurnool,Dengue,0.3953777833556785,Moderate,2025-12-28
+Andhra Pradesh,Kurnool,Influenza,0.48519249770170225,Moderate,2025-12-28
+Andhra Pradesh,Kurnool,Malaria,0.11711457087981875,Low,2025-12-28
+Andhra Pradesh,Kurnool,Typhoid,0.6925215471644073,High,2025-12-28
+Andhra Pradesh,Manyam,Cholera,0.1129758127014373,Low,2025-12-28
+Andhra Pradesh,Manyam,Dengue,0.25557729045367844,Moderate,2025-12-28
+Andhra Pradesh,Manyam,Influenza,0.14907003160047655,Low,2025-12-28
+Andhra Pradesh,Manyam,Malaria,0.4816922794299031,Moderate,2025-12-28
+Andhra Pradesh,Manyam,Typhoid,0.3587971560670823,Moderate,2025-12-28
+Andhra Pradesh,Nandyal,Cholera,0.2644301985610454,Moderate,2025-12-28
+Andhra Pradesh,Nandyal,Dengue,0.10756329531538222,Low,2025-12-28
+Andhra Pradesh,Nandyal,Influenza,0.38086546027481927,Moderate,2025-12-28
+Andhra Pradesh,Nandyal,Malaria,0.23823361143776645,Moderate,2025-12-28
+Andhra Pradesh,Nandyal,Typhoid,0.1568954597971724,Low,2025-12-28
+Andhra Pradesh,Nellore,Cholera,0.10362709377732389,Low,2025-12-28
+Andhra Pradesh,Nellore,Dengue,0.7123512713053695,High,2025-12-28
+Andhra Pradesh,Nellore,Influenza,0.295829234305061,Moderate,2025-12-28
+Andhra Pradesh,Nellore,Malaria,0.24288904103611464,Moderate,2025-12-28
+Andhra Pradesh,Nellore,Typhoid,0.3355355106372463,Moderate,2025-12-28
+Andhra Pradesh,Ntr,Cholera,0.119114243292156,Low,2025-12-28
+Andhra Pradesh,Ntr,Dengue,0.17926736132592233,Low,2025-12-28
+Andhra Pradesh,Ntr,Influenza,0.1366594527564084,Low,2025-12-28
+Andhra Pradesh,Ntr,Malaria,0.3187281729533881,Moderate,2025-12-28
+Andhra Pradesh,Ntr,Typhoid,0.5468323518197696,High,2025-12-28
+Andhra Pradesh,Palnadu,Cholera,0.5266648068667743,High,2025-12-28
+Andhra Pradesh,Palnadu,Dengue,0.27418562602341456,Moderate,2025-12-28
+Andhra Pradesh,Palnadu,Influenza,0.33254853638952786,Moderate,2025-12-28
+Andhra Pradesh,Palnadu,Malaria,0.6255191479045872,High,2025-12-28
+Andhra Pradesh,Palnadu,Typhoid,0.1443634558626201,Low,2025-12-28
+Andhra Pradesh,Prakasam,Cholera,0.3337609899177073,Moderate,2025-12-28
+Andhra Pradesh,Prakasam,Dengue,0.10524482820618747,Low,2025-12-28
+Andhra Pradesh,Prakasam,Influenza,0.23826766877461134,Moderate,2025-12-28
+Andhra Pradesh,Prakasam,Malaria,0.5045860335860969,High,2025-12-28
+Andhra Pradesh,Prakasam,Typhoid,0.2881066809162096,Moderate,2025-12-28
+Andhra Pradesh,Sri Sathya Sai,Cholera,0.33303154977487803,Moderate,2025-12-28
+Andhra Pradesh,Sri Sathya Sai,Dengue,0.28737784308250175,Moderate,2025-12-28
+Andhra Pradesh,Sri Sathya Sai,Influenza,0.5589068914832919,High,2025-12-28
+Andhra Pradesh,Sri Sathya Sai,Malaria,0.25385696249548634,Moderate,2025-12-28
+Andhra Pradesh,Sri Sathya Sai,Typhoid,0.3316924755430948,Moderate,2025-12-28
+Andhra Pradesh,Srikakulam,Cholera,0.28096962334984804,Moderate,2025-12-28
+Andhra Pradesh,Srikakulam,Dengue,0.2549452972977269,Moderate,2025-12-28
+Andhra Pradesh,Srikakulam,Influenza,0.11431849876154077,Low,2025-12-28
+Andhra Pradesh,Srikakulam,Malaria,0.2568453318735904,Moderate,2025-12-28
+Andhra Pradesh,Srikakulam,Typhoid,0.156004276622171,Low,2025-12-28
+Andhra Pradesh,Tirupati,Cholera,0.1303731319764937,Low,2025-12-28
+Andhra Pradesh,Tirupati,Dengue,0.11970796248059132,Low,2025-12-28
+Andhra Pradesh,Tirupati,Influenza,0.2188046228438981,Moderate,2025-12-28
+Andhra Pradesh,Tirupati,Malaria,0.2158818462397218,Moderate,2025-12-28
+Andhra Pradesh,Tirupati,Typhoid,0.37807457411844547,Moderate,2025-12-28
+Andhra Pradesh,Visakhapatnam,Cholera,0.28064885022601993,Moderate,2025-12-28
+Andhra Pradesh,Visakhapatnam,Dengue,0.32746929800339497,Moderate,2025-12-28
+Andhra Pradesh,Visakhapatnam,Influenza,0.38039300261297415,Moderate,2025-12-28
+Andhra Pradesh,Visakhapatnam,Malaria,0.48325888223358826,Moderate,2025-12-28
+Andhra Pradesh,Visakhapatnam,Typhoid,0.6910510346728583,High,2025-12-28
+Andhra Pradesh,Vizianagaram,Cholera,0.34046786002919294,Moderate,2025-12-28
+Andhra Pradesh,Vizianagaram,Dengue,0.46061568643070705,Moderate,2025-12-28
+Andhra Pradesh,Vizianagaram,Influenza,0.22950526735566162,Moderate,2025-12-28
+Andhra Pradesh,Vizianagaram,Malaria,0.19912451734716397,Low,2025-12-28
+Andhra Pradesh,Vizianagaram,Typhoid,0.4352678924563024,Moderate,2025-12-28
+Andhra Pradesh,West Godavari,Cholera,0.13207794692207533,Low,2025-12-28
+Andhra Pradesh,West Godavari,Dengue,0.3668861751826026,Moderate,2025-12-28
+Andhra Pradesh,West Godavari,Influenza,0.1864686037783781,Low,2025-12-28
+Andhra Pradesh,West Godavari,Malaria,0.276538763084494,Moderate,2025-12-28
+Andhra Pradesh,West Godavari,Typhoid,0.1087664384514771,Low,2025-12-28
+Karnataka,Bagalkot,Cholera,0.8258855318464381,Critical,2025-12-28
+Karnataka,Bagalkot,Dengue,0.2667570114047457,Moderate,2025-12-28
+Karnataka,Bagalkot,Influenza,0.35873389052792803,Moderate,2025-12-28
+Karnataka,Bagalkot,Malaria,0.15468329907555403,Low,2025-12-28
+Karnataka,Bagalkot,Typhoid,0.2829118132430546,Moderate,2025-12-28
+Karnataka,Ballari,Cholera,0.2541626899243546,Moderate,2025-12-28
+Karnataka,Ballari,Dengue,0.5024500685438377,High,2025-12-28
+Karnataka,Ballari,Influenza,0.5627932160134861,High,2025-12-28
+Karnataka,Ballari,Malaria,0.36558125767085814,Moderate,2025-12-28
+Karnataka,Ballari,Typhoid,0.32079587567175555,Moderate,2025-12-28
+Karnataka,Belagavi,Cholera,0.2013938263081336,Moderate,2025-12-28
+Karnataka,Belagavi,Dengue,0.32315378653955185,Moderate,2025-12-28
+Karnataka,Belagavi,Influenza,0.13814489546144507,Low,2025-12-28
+Karnataka,Belagavi,Malaria,0.6021910566960189,High,2025-12-28
+Karnataka,Belagavi,Typhoid,0.1429916886883068,Low,2025-12-28
+Karnataka,Bengaluru Rural,Cholera,0.17689299278772108,Low,2025-12-28
+Karnataka,Bengaluru Rural,Dengue,0.49549183746125414,Moderate,2025-12-28
+Karnataka,Bengaluru Rural,Influenza,0.36532202895424803,Moderate,2025-12-28
+Karnataka,Bengaluru Rural,Malaria,0.22030721292927644,Moderate,2025-12-28
+Karnataka,Bengaluru Rural,Typhoid,0.1898865905787436,Low,2025-12-28
+Karnataka,Bengaluru Urban,Cholera,0.8638589120713268,Critical,2025-12-28
+Karnataka,Bengaluru Urban,Dengue,0.7990251614856537,Critical,2025-12-28
+Karnataka,Bengaluru Urban,Influenza,0.4069401891207777,Moderate,2025-12-28
+Karnataka,Bengaluru Urban,Malaria,0.602664996141033,High,2025-12-28
+Karnataka,Bengaluru Urban,Typhoid,0.30544640183421334,Moderate,2025-12-28
+Karnataka,Bidar,Cholera,0.1402880016948926,Low,2025-12-28
+Karnataka,Bidar,Dengue,0.32752402902431665,Moderate,2025-12-28
+Karnataka,Bidar,Influenza,0.35554774530806577,Moderate,2025-12-28
+Karnataka,Bidar,Malaria,0.11121996021160507,Low,2025-12-28
+Karnataka,Bidar,Typhoid,0.26834729918926914,Moderate,2025-12-28
+Karnataka,Chamarajanagar,Cholera,0.1919283410911405,Low,2025-12-28
+Karnataka,Chamarajanagar,Dengue,0.29128548823694744,Moderate,2025-12-28
+Karnataka,Chamarajanagar,Influenza,0.3140954993150594,Moderate,2025-12-28
+Karnataka,Chamarajanagar,Malaria,0.7480552545574055,High,2025-12-28
+Karnataka,Chamarajanagar,Typhoid,0.6659454411100144,High,2025-12-28
+Karnataka,Chikkaballapur,Cholera,0.2635230084692759,Moderate,2025-12-28
+Karnataka,Chikkaballapur,Dengue,0.24399921359322885,Moderate,2025-12-28
+Karnataka,Chikkaballapur,Influenza,0.9861499923875026,Critical,2025-12-28
+Karnataka,Chikkaballapur,Malaria,0.19134646273166694,Low,2025-12-28
+Karnataka,Chikkaballapur,Typhoid,0.3935138208775375,Moderate,2025-12-28
+Karnataka,Chikkamagaluru,Cholera,0.27284931218267583,Moderate,2025-12-28
+Karnataka,Chikkamagaluru,Dengue,0.7189866638113824,High,2025-12-28
+Karnataka,Chikkamagaluru,Influenza,0.13071862765528874,Low,2025-12-28
+Karnataka,Chikkamagaluru,Malaria,0.35780069455868946,Moderate,2025-12-28
+Karnataka,Chikkamagaluru,Typhoid,0.15206568215651575,Low,2025-12-28
+Karnataka,Chitradurga,Cholera,0.22040291247560867,Moderate,2025-12-28
+Karnataka,Chitradurga,Dengue,0.26292184598224244,Moderate,2025-12-28
+Karnataka,Chitradurga,Influenza,0.21198787139105857,Moderate,2025-12-28
+Karnataka,Chitradurga,Malaria,0.925036331186885,Critical,2025-12-28
+Karnataka,Chitradurga,Typhoid,0.7448727037846959,High,2025-12-28
+Karnataka,Dakshina Kannada,Cholera,0.24875155931336035,Moderate,2025-12-28
+Karnataka,Dakshina Kannada,Dengue,0.15876109469012195,Low,2025-12-28
+Karnataka,Dakshina Kannada,Influenza,0.7880382996870304,Critical,2025-12-28
+Karnataka,Dakshina Kannada,Malaria,0.17067612712041474,Low,2025-12-28
+Karnataka,Dakshina Kannada,Typhoid,0.2749499792469613,Moderate,2025-12-28
+Karnataka,Davangere,Cholera,0.6809103289246593,High,2025-12-28
+Karnataka,Davangere,Dengue,0.4121338532666362,Moderate,2025-12-28
+Karnataka,Davangere,Influenza,0.5506565926912529,High,2025-12-28
+Karnataka,Davangere,Malaria,0.43637062385574255,Moderate,2025-12-28
+Karnataka,Davangere,Typhoid,0.14335713674490297,Low,2025-12-28
+Karnataka,Gadag,Cholera,0.6591692915719316,High,2025-12-28
+Karnataka,Gadag,Dengue,0.12859683647733255,Low,2025-12-28
+Karnataka,Gadag,Influenza,0.4859140793725485,Moderate,2025-12-28
+Karnataka,Gadag,Malaria,0.12474065278211016,Low,2025-12-28
+Karnataka,Gadag,Typhoid,0.14551969630555175,Low,2025-12-28
+Karnataka,Hassan,Cholera,0.45606153465064625,Moderate,2025-12-28
+Karnataka,Hassan,Dengue,0.16746429552902248,Low,2025-12-28
+Karnataka,Hassan,Influenza,0.5210912280586475,High,2025-12-28
+Karnataka,Hassan,Malaria,0.14201097755435793,Low,2025-12-28
+Karnataka,Hassan,Typhoid,0.29336845102266357,Moderate,2025-12-28
+Karnataka,Haveri,Cholera,0.20068214045141286,Moderate,2025-12-28
+Karnataka,Haveri,Dengue,0.2794864247943113,Moderate,2025-12-28
+Karnataka,Haveri,Influenza,0.471487953026857,Moderate,2025-12-28
+Karnataka,Haveri,Malaria,0.3940270671284889,Moderate,2025-12-28
+Karnataka,Haveri,Typhoid,0.5599899024953892,High,2025-12-28
+Karnataka,Hubli-Dharwad,Cholera,0.7028488427717744,High,2025-12-28
+Karnataka,Hubli-Dharwad,Dengue,0.25971183550096133,Moderate,2025-12-28
+Karnataka,Hubli-Dharwad,Influenza,0.5830621358471701,High,2025-12-28
+Karnataka,Hubli-Dharwad,Malaria,0.9906634118171039,Critical,2025-12-28
+Karnataka,Hubli-Dharwad,Typhoid,0.19400131740762866,Low,2025-12-28
+Karnataka,Kalaburagi,Cholera,0.7896672348558169,Critical,2025-12-28
+Karnataka,Kalaburagi,Dengue,0.4040387839763899,Moderate,2025-12-28
+Karnataka,Kalaburagi,Influenza,0.20272637869232057,Moderate,2025-12-28
+Karnataka,Kalaburagi,Malaria,0.6916783992919981,High,2025-12-28
+Karnataka,Kalaburagi,Typhoid,0.6001124104178244,High,2025-12-28
+Karnataka,Kodagu,Cholera,0.38574512426129826,Moderate,2025-12-28
+Karnataka,Kodagu,Dengue,0.13918050800812962,Low,2025-12-28
+Karnataka,Kodagu,Influenza,0.4727389681808104,Moderate,2025-12-28
+Karnataka,Kodagu,Malaria,0.1525329416962643,Low,2025-12-28
+Karnataka,Kodagu,Typhoid,0.48179217156641874,Moderate,2025-12-28
+Karnataka,Kolar,Cholera,0.8148297278660328,Critical,2025-12-28
+Karnataka,Kolar,Dengue,0.13091365582371933,Low,2025-12-28
+Karnataka,Kolar,Influenza,0.5780148590381486,High,2025-12-28
+Karnataka,Kolar,Malaria,0.12805153494832267,Low,2025-12-28
+Karnataka,Kolar,Typhoid,0.13343781098394653,Low,2025-12-28
+Karnataka,Koppal,Cholera,0.5118265030611215,High,2025-12-28
+Karnataka,Koppal,Dengue,0.2512631298184731,Moderate,2025-12-28
+Karnataka,Koppal,Influenza,0.2075996707753905,Moderate,2025-12-28
+Karnataka,Koppal,Malaria,0.4419115932550224,Moderate,2025-12-28
+Karnataka,Koppal,Typhoid,0.33595683113466346,Moderate,2025-12-28
+Karnataka,Mandya,Cholera,0.7675192010434787,Critical,2025-12-28
+Karnataka,Mandya,Dengue,0.3516767055726423,Moderate,2025-12-28
+Karnataka,Mandya,Influenza,0.4166515170821815,Moderate,2025-12-28
+Karnataka,Mandya,Malaria,0.35078270126534583,Moderate,2025-12-28
+Karnataka,Mandya,Typhoid,0.8735334592889284,Critical,2025-12-28
+Karnataka,Mangaluru,Cholera,0.2955324358818774,Moderate,2025-12-28
+Karnataka,Mangaluru,Dengue,0.27224996278354585,Moderate,2025-12-28
+Karnataka,Mangaluru,Influenza,0.2698940109814275,Moderate,2025-12-28
+Karnataka,Mangaluru,Malaria,0.6705227204902657,High,2025-12-28
+Karnataka,Mangaluru,Typhoid,0.12526558465583582,Low,2025-12-28
+Karnataka,Mysuru,Cholera,0.18607774688024037,Low,2025-12-28
+Karnataka,Mysuru,Dengue,0.20143270197054414,Moderate,2025-12-28
+Karnataka,Mysuru,Influenza,0.5697079370216885,High,2025-12-28
+Karnataka,Mysuru,Malaria,0.44511730180333897,Moderate,2025-12-28
+Karnataka,Mysuru,Typhoid,0.14156877573743998,Low,2025-12-28
+Karnataka,Raichur,Cholera,0.7264742772858572,High,2025-12-28
+Karnataka,Raichur,Dengue,0.3690838202600434,Moderate,2025-12-28
+Karnataka,Raichur,Influenza,0.12905822243530785,Low,2025-12-28
+Karnataka,Raichur,Malaria,0.12690044835934355,Low,2025-12-28
+Karnataka,Raichur,Typhoid,0.4618640808097635,Moderate,2025-12-28
+Karnataka,Ramanagara,Cholera,0.598856367298223,High,2025-12-28
+Karnataka,Ramanagara,Dengue,0.7402747855191026,High,2025-12-28
+Karnataka,Ramanagara,Influenza,0.4275616138967363,Moderate,2025-12-28
+Karnataka,Ramanagara,Malaria,0.5423502316212303,High,2025-12-28
+Karnataka,Ramanagara,Typhoid,0.5591947579520135,High,2025-12-28
+Karnataka,Shivamogga,Cholera,0.1476945963975873,Low,2025-12-28
+Karnataka,Shivamogga,Dengue,0.6343604410185423,High,2025-12-28
+Karnataka,Shivamogga,Influenza,0.4089083318168235,Moderate,2025-12-28
+Karnataka,Shivamogga,Malaria,0.41359131268090565,Moderate,2025-12-28
+Karnataka,Shivamogga,Typhoid,0.4898775131746288,Moderate,2025-12-28
+Karnataka,Tumakuru,Cholera,0.1859113130111416,Low,2025-12-28
+Karnataka,Tumakuru,Dengue,0.706588167813674,High,2025-12-28
+Karnataka,Tumakuru,Influenza,0.2012842060760877,Moderate,2025-12-28
+Karnataka,Tumakuru,Malaria,0.300039935905976,Moderate,2025-12-28
+Karnataka,Tumakuru,Typhoid,0.12561192035101743,Low,2025-12-28
+Karnataka,Udupi,Cholera,0.6576657973131321,High,2025-12-28
+Karnataka,Udupi,Dengue,0.2899800602468541,Moderate,2025-12-28
+Karnataka,Udupi,Influenza,0.14020856304617368,Low,2025-12-28
+Karnataka,Udupi,Malaria,0.7897824654982307,Critical,2025-12-28
+Karnataka,Udupi,Typhoid,0.2794760470194239,Moderate,2025-12-28
+Karnataka,Uttara Kannada,Cholera,0.20238991991753227,Moderate,2025-12-28
+Karnataka,Uttara Kannada,Dengue,0.2643147149579405,Moderate,2025-12-28
+Karnataka,Uttara Kannada,Influenza,0.2372107577615412,Moderate,2025-12-28
+Karnataka,Uttara Kannada,Malaria,0.35225391099891157,Moderate,2025-12-28
+Karnataka,Uttara Kannada,Typhoid,0.18347677196744655,Low,2025-12-28
+Karnataka,Vijayapura,Cholera,0.27532631138795716,Moderate,2025-12-28
+Karnataka,Vijayapura,Dengue,0.7621009846452381,Critical,2025-12-28
+Karnataka,Vijayapura,Influenza,0.269946093100247,Moderate,2025-12-28
+Karnataka,Vijayapura,Malaria,0.12961361677492234,Low,2025-12-28
+Karnataka,Vijayapura,Typhoid,0.42093168911000356,Moderate,2025-12-28
+Karnataka,Yadgir,Cholera,0.28825587327807617,Moderate,2025-12-28
+Karnataka,Yadgir,Dengue,0.593113520016786,High,2025-12-28
+Karnataka,Yadgir,Influenza,0.5858473814400509,High,2025-12-28
+Karnataka,Yadgir,Malaria,0.25991591133917624,Moderate,2025-12-28
+Karnataka,Yadgir,Typhoid,0.1234952085389473,Low,2025-12-28
+Kerala,Alappuzha,Cholera,1.0,Critical,2025-12-28
+Kerala,Alappuzha,Dengue,0.8701656723733198,Critical,2025-12-28
+Kerala,Alappuzha,Influenza,0.9902919472583491,Critical,2025-12-28
+Kerala,Alappuzha,Malaria,0.7923839383745139,Critical,2025-12-28
+Kerala,Alappuzha,Typhoid,1.0,Critical,2025-12-28
+Kerala,Ernakulam,Cholera,0.9785382024531926,Critical,2025-12-28
+Kerala,Ernakulam,Dengue,0.9274402196198359,Critical,2025-12-28
+Kerala,Ernakulam,Influenza,1.0,Critical,2025-12-28
+Kerala,Ernakulam,Malaria,1.0,Critical,2025-12-28
+Kerala,Ernakulam,Typhoid,1.0,Critical,2025-12-28
+Kerala,Idukki,Cholera,1.0,Critical,2025-12-28
+Kerala,Idukki,Dengue,0.9568859496000245,Critical,2025-12-28
+Kerala,Idukki,Influenza,1.0,Critical,2025-12-28
+Kerala,Idukki,Malaria,0.9143604559962587,Critical,2025-12-28
+Kerala,Idukki,Typhoid,0.8549266024810344,Critical,2025-12-28
+Kerala,Kannur,Cholera,0.9116229990668043,Critical,2025-12-28
+Kerala,Kannur,Dengue,1.0,Critical,2025-12-28
+Kerala,Kannur,Influenza,1.0,Critical,2025-12-28
+Kerala,Kannur,Malaria,1.0,Critical,2025-12-28
+Kerala,Kannur,Typhoid,0.9884806362475114,Critical,2025-12-28
+Kerala,Kasaragod,Cholera,0.8729064980373169,Critical,2025-12-28
+Kerala,Kasaragod,Dengue,0.9816744015880905,Critical,2025-12-28
+Kerala,Kasaragod,Influenza,0.7814215498111907,Critical,2025-12-28
+Kerala,Kasaragod,Malaria,1.0,Critical,2025-12-28
+Kerala,Kasaragod,Typhoid,0.9523150943097615,Critical,2025-12-28
+Kerala,Kollam,Cholera,1.0,Critical,2025-12-28
+Kerala,Kollam,Dengue,0.8980520271817124,Critical,2025-12-28
+Kerala,Kollam,Influenza,0.8636584539368465,Critical,2025-12-28
+Kerala,Kollam,Malaria,0.5407333400519487,High,2025-12-28
+Kerala,Kollam,Typhoid,0.9061842141791053,Critical,2025-12-28
+Kerala,Kottayam,Cholera,1.0,Critical,2025-12-28
+Kerala,Kottayam,Dengue,0.8447164262031988,Critical,2025-12-28
+Kerala,Kottayam,Influenza,0.990668200810569,Critical,2025-12-28
+Kerala,Kottayam,Malaria,1.0,Critical,2025-12-28
+Kerala,Kottayam,Typhoid,0.8585187785112075,Critical,2025-12-28
+Kerala,Kozhikode,Cholera,0.9248742948187713,Critical,2025-12-28
+Kerala,Kozhikode,Dengue,1.0,Critical,2025-12-28
+Kerala,Kozhikode,Influenza,0.9911421503633814,Critical,2025-12-28
+Kerala,Kozhikode,Malaria,1.0,Critical,2025-12-28
+Kerala,Kozhikode,Typhoid,0.9685415109918727,Critical,2025-12-28
+Kerala,Malappuram,Cholera,1.0,Critical,2025-12-28
+Kerala,Malappuram,Dengue,1.0,Critical,2025-12-28
+Kerala,Malappuram,Influenza,0.9915769720582976,Critical,2025-12-28
+Kerala,Malappuram,Malaria,1.0,Critical,2025-12-28
+Kerala,Malappuram,Typhoid,0.9645217404018203,Critical,2025-12-28
+Kerala,Palakkad,Cholera,0.9266489758768564,Critical,2025-12-28
+Kerala,Palakkad,Dengue,1.0,Critical,2025-12-28
+Kerala,Palakkad,Influenza,0.775631242507304,Critical,2025-12-28
+Kerala,Palakkad,Malaria,0.9689583744783273,Critical,2025-12-28
+Kerala,Palakkad,Typhoid,1.0,Critical,2025-12-28
+Kerala,Pathanamthitta,Cholera,0.8876780551465007,Critical,2025-12-28
+Kerala,Pathanamthitta,Dengue,1.0,Critical,2025-12-28
+Kerala,Pathanamthitta,Influenza,1.0,Critical,2025-12-28
+Kerala,Pathanamthitta,Malaria,0.9256205881953249,Critical,2025-12-28
+Kerala,Pathanamthitta,Typhoid,1.0,Critical,2025-12-28
+Kerala,Thiruvananthapuram,Cholera,1.0,Critical,2025-12-28
+Kerala,Thiruvananthapuram,Dengue,1.0,Critical,2025-12-28
+Kerala,Thiruvananthapuram,Influenza,0.8689809409423197,Critical,2025-12-28
+Kerala,Thiruvananthapuram,Malaria,1.0,Critical,2025-12-28
+Kerala,Thiruvananthapuram,Typhoid,0.9688404116228312,Critical,2025-12-28
+Kerala,Thrissur,Cholera,0.8229178030102855,Critical,2025-12-28
+Kerala,Thrissur,Dengue,0.9398233779784868,Critical,2025-12-28
+Kerala,Thrissur,Influenza,1.0,Critical,2025-12-28
+Kerala,Thrissur,Malaria,0.9704939730579147,Critical,2025-12-28
+Kerala,Thrissur,Typhoid,0.8304598801706969,Critical,2025-12-28
+Kerala,Wayanad,Cholera,0.8221459286520213,Critical,2025-12-28
+Kerala,Wayanad,Dengue,1.0,Critical,2025-12-28
+Kerala,Wayanad,Influenza,0.6864292133762505,High,2025-12-28
+Kerala,Wayanad,Malaria,0.6279929815356049,High,2025-12-28
+Kerala,Wayanad,Typhoid,0.9850379929869391,Critical,2025-12-28
+Tamil Nadu,Ariyalur,Cholera,0.9807795264804291,Critical,2025-12-28
+Tamil Nadu,Ariyalur,Dengue,0.751438627440466,Critical,2025-12-28
+Tamil Nadu,Ariyalur,Influenza,0.4925845717545586,Moderate,2025-12-28
+Tamil Nadu,Ariyalur,Malaria,0.9073119667819367,Critical,2025-12-28
+Tamil Nadu,Ariyalur,Typhoid,0.5651708834723324,High,2025-12-28
+Tamil Nadu,Chengalpattu,Cholera,0.5132746911015559,High,2025-12-28
+Tamil Nadu,Chengalpattu,Dengue,0.9175193171210271,Critical,2025-12-28
+Tamil Nadu,Chengalpattu,Influenza,0.5436673812650356,High,2025-12-28
+Tamil Nadu,Chengalpattu,Malaria,0.6001367803489991,High,2025-12-28
+Tamil Nadu,Chengalpattu,Typhoid,0.5127483296428006,High,2025-12-28
+Tamil Nadu,Chennai,Cholera,0.9615673178090159,Critical,2025-12-28
+Tamil Nadu,Chennai,Dengue,0.9922358274664282,Critical,2025-12-28
+Tamil Nadu,Chennai,Influenza,1.0,Critical,2025-12-28
+Tamil Nadu,Chennai,Malaria,1.0,Critical,2025-12-28
+Tamil Nadu,Chennai,Typhoid,0.2880262414987932,Moderate,2025-12-28
+Tamil Nadu,Coimbatore,Cholera,0.592632302569559,High,2025-12-28
+Tamil Nadu,Coimbatore,Dengue,0.4998829024041118,Moderate,2025-12-28
+Tamil Nadu,Coimbatore,Influenza,0.3640354904319846,Moderate,2025-12-28
+Tamil Nadu,Coimbatore,Malaria,1.0,Critical,2025-12-28
+Tamil Nadu,Coimbatore,Typhoid,0.7468660231605413,High,2025-12-28
+Tamil Nadu,Cuddalore,Cholera,0.800209495627244,Critical,2025-12-28
+Tamil Nadu,Cuddalore,Dengue,0.4924355633101113,Moderate,2025-12-28
+Tamil Nadu,Cuddalore,Influenza,0.6317294747332576,High,2025-12-28
+Tamil Nadu,Cuddalore,Malaria,0.2041915904751258,Moderate,2025-12-28
+Tamil Nadu,Cuddalore,Typhoid,0.7278719235969924,High,2025-12-28
+Tamil Nadu,Dharmapuri,Cholera,0.4570118057939214,Moderate,2025-12-28
+Tamil Nadu,Dharmapuri,Dengue,0.9012311701390154,Critical,2025-12-28
+Tamil Nadu,Dharmapuri,Influenza,1.0,Critical,2025-12-28
+Tamil Nadu,Dharmapuri,Malaria,0.37265667566154037,Moderate,2025-12-28
+Tamil Nadu,Dharmapuri,Typhoid,0.4454786122235689,Moderate,2025-12-28
+Tamil Nadu,Dindigul,Cholera,0.4425265610527779,Moderate,2025-12-28
+Tamil Nadu,Dindigul,Dengue,0.7996915893874363,Critical,2025-12-28
+Tamil Nadu,Dindigul,Influenza,0.31298317513094454,Moderate,2025-12-28
+Tamil Nadu,Dindigul,Malaria,0.6514711508215585,High,2025-12-28
+Tamil Nadu,Dindigul,Typhoid,0.5927074607154517,High,2025-12-28
+Tamil Nadu,Erode,Cholera,0.4050672189235194,Moderate,2025-12-28
+Tamil Nadu,Erode,Dengue,0.6253614114279997,High,2025-12-28
+Tamil Nadu,Erode,Influenza,0.5042789730018827,High,2025-12-28
+Tamil Nadu,Erode,Malaria,0.6325969809327913,High,2025-12-28
+Tamil Nadu,Erode,Typhoid,0.5784654813101007,High,2025-12-28
+Tamil Nadu,Kallakurichi,Cholera,0.5823775322905859,High,2025-12-28
+Tamil Nadu,Kallakurichi,Dengue,0.6555047690916711,High,2025-12-28
+Tamil Nadu,Kallakurichi,Influenza,0.37874621862909774,Moderate,2025-12-28
+Tamil Nadu,Kallakurichi,Malaria,0.6711391937587053,High,2025-12-28
+Tamil Nadu,Kallakurichi,Typhoid,0.7694157623412775,Critical,2025-12-28
+Tamil Nadu,Kancheepuram,Cholera,0.35640790185305427,Moderate,2025-12-28
+Tamil Nadu,Kancheepuram,Dengue,0.5604577005416883,High,2025-12-28
+Tamil Nadu,Kancheepuram,Influenza,0.2972534267866578,Moderate,2025-12-28
+Tamil Nadu,Kancheepuram,Malaria,0.41655254533585584,Moderate,2025-12-28
+Tamil Nadu,Kancheepuram,Typhoid,0.4111634322574593,Moderate,2025-12-28
+Tamil Nadu,Kanyakumari,Cholera,0.5497732976424147,High,2025-12-28
+Tamil Nadu,Kanyakumari,Dengue,0.9822827657571449,Critical,2025-12-28
+Tamil Nadu,Kanyakumari,Influenza,0.7243048154387437,High,2025-12-28
+Tamil Nadu,Kanyakumari,Malaria,0.5413800810131641,High,2025-12-28
+Tamil Nadu,Kanyakumari,Typhoid,0.8875456916225277,Critical,2025-12-28
+Tamil Nadu,Karur,Cholera,0.39083220471798574,Moderate,2025-12-28
+Tamil Nadu,Karur,Dengue,0.4669438005192973,Moderate,2025-12-28
+Tamil Nadu,Karur,Influenza,0.4760931389866423,Moderate,2025-12-28
+Tamil Nadu,Karur,Malaria,0.33537243660188065,Moderate,2025-12-28
+Tamil Nadu,Karur,Typhoid,0.4722983352857264,Moderate,2025-12-28
+Tamil Nadu,Krishnagiri,Cholera,0.9482628524392637,Critical,2025-12-28
+Tamil Nadu,Krishnagiri,Dengue,0.7709810811134788,Critical,2025-12-28
+Tamil Nadu,Krishnagiri,Influenza,0.9680241106784925,Critical,2025-12-28
+Tamil Nadu,Krishnagiri,Malaria,0.4178482830086637,Moderate,2025-12-28
+Tamil Nadu,Krishnagiri,Typhoid,0.35455840045643894,Moderate,2025-12-28
+Tamil Nadu,Madurai,Cholera,0.425517005662467,Moderate,2025-12-28
+Tamil Nadu,Madurai,Dengue,0.9534215479007486,Critical,2025-12-28
+Tamil Nadu,Madurai,Influenza,0.9646961232567035,Critical,2025-12-28
+Tamil Nadu,Madurai,Malaria,0.5296019114893289,High,2025-12-28
+Tamil Nadu,Madurai,Typhoid,0.921371098371966,Critical,2025-12-28
+Tamil Nadu,Mayiladuthurai,Cholera,0.25116107856732045,Moderate,2025-12-28
+Tamil Nadu,Mayiladuthurai,Dengue,0.8996436796481677,Critical,2025-12-28
+Tamil Nadu,Mayiladuthurai,Influenza,0.6166505737688092,High,2025-12-28
+Tamil Nadu,Mayiladuthurai,Malaria,0.42422119919355405,Moderate,2025-12-28
+Tamil Nadu,Mayiladuthurai,Typhoid,0.8207117953901679,Critical,2025-12-28
+Tamil Nadu,Nagapattinam,Cholera,0.5482130235142366,High,2025-12-28
+Tamil Nadu,Nagapattinam,Dengue,0.5571044823819937,High,2025-12-28
+Tamil Nadu,Nagapattinam,Influenza,0.6733384939888496,High,2025-12-28
+Tamil Nadu,Nagapattinam,Malaria,0.7329877616861946,High,2025-12-28
+Tamil Nadu,Nagapattinam,Typhoid,0.40563796354579285,Moderate,2025-12-28
+Tamil Nadu,Namakkal,Cholera,0.7926889555109152,Critical,2025-12-28
+Tamil Nadu,Namakkal,Dengue,0.37901008015224014,Moderate,2025-12-28
+Tamil Nadu,Namakkal,Influenza,0.5769943386890881,High,2025-12-28
+Tamil Nadu,Namakkal,Malaria,0.5512817575498942,High,2025-12-28
+Tamil Nadu,Namakkal,Typhoid,0.49343552653296385,Moderate,2025-12-28
+Tamil Nadu,Nilgiris,Cholera,0.6540449818281876,High,2025-12-28
+Tamil Nadu,Nilgiris,Dengue,0.5249833584897511,High,2025-12-28
+Tamil Nadu,Nilgiris,Influenza,0.5171772842957488,High,2025-12-28
+Tamil Nadu,Nilgiris,Malaria,0.7793708965586283,Critical,2025-12-28
+Tamil Nadu,Nilgiris,Typhoid,1.0,Critical,2025-12-28
+Tamil Nadu,Perambalur,Cholera,0.625512730675655,High,2025-12-28
+Tamil Nadu,Perambalur,Dengue,0.7445174512885785,High,2025-12-28
+Tamil Nadu,Perambalur,Influenza,0.49940765930515063,Moderate,2025-12-28
+Tamil Nadu,Perambalur,Malaria,0.5283481691726255,High,2025-12-28
+Tamil Nadu,Perambalur,Typhoid,0.2815496559103955,Moderate,2025-12-28
+Tamil Nadu,Pudukkottai,Cholera,0.6862311006143709,High,2025-12-28
+Tamil Nadu,Pudukkottai,Dengue,0.8303085262089989,Critical,2025-12-28
+Tamil Nadu,Pudukkottai,Influenza,0.5349025721820487,High,2025-12-28
+Tamil Nadu,Pudukkottai,Malaria,0.5547817337410759,High,2025-12-28
+Tamil Nadu,Pudukkottai,Typhoid,0.9460624678462874,Critical,2025-12-28
+Tamil Nadu,Ramanathapuram,Cholera,0.9019725950752967,Critical,2025-12-28
+Tamil Nadu,Ramanathapuram,Dengue,0.46991121518446244,Moderate,2025-12-28
+Tamil Nadu,Ramanathapuram,Influenza,0.5510942946966992,High,2025-12-28
+Tamil Nadu,Ramanathapuram,Malaria,0.5952307720378831,High,2025-12-28
+Tamil Nadu,Ramanathapuram,Typhoid,0.3907583450906378,Moderate,2025-12-28
+Tamil Nadu,Ranipet,Cholera,0.7264407273901751,High,2025-12-28
+Tamil Nadu,Ranipet,Dengue,0.5952974346029178,High,2025-12-28
+Tamil Nadu,Ranipet,Influenza,0.8544068087851399,Critical,2025-12-28
+Tamil Nadu,Ranipet,Malaria,0.3358330325447659,Moderate,2025-12-28
+Tamil Nadu,Ranipet,Typhoid,1.0,Critical,2025-12-28
+Tamil Nadu,Salem,Cholera,1.0,Critical,2025-12-28
+Tamil Nadu,Salem,Dengue,1.0,Critical,2025-12-28
+Tamil Nadu,Salem,Influenza,0.9003921196904757,Critical,2025-12-28
+Tamil Nadu,Salem,Malaria,0.9051911325670347,Critical,2025-12-28
+Tamil Nadu,Salem,Typhoid,0.4848638230072828,Moderate,2025-12-28
+Tamil Nadu,Sivaganga,Cholera,0.7395411735672227,High,2025-12-28
+Tamil Nadu,Sivaganga,Dengue,0.8063402010887738,Critical,2025-12-28
+Tamil Nadu,Sivaganga,Influenza,0.8712393026317279,Critical,2025-12-28
+Tamil Nadu,Sivaganga,Malaria,0.5147503228916981,High,2025-12-28
+Tamil Nadu,Sivaganga,Typhoid,0.7867901047072459,Critical,2025-12-28
+Tamil Nadu,Tenkasi,Cholera,0.3809540011928396,Moderate,2025-12-28
+Tamil Nadu,Tenkasi,Dengue,0.41648338858949674,Moderate,2025-12-28
+Tamil Nadu,Tenkasi,Influenza,0.19929073347191123,Low,2025-12-28
+Tamil Nadu,Tenkasi,Malaria,0.7188360675231272,High,2025-12-28
+Tamil Nadu,Tenkasi,Typhoid,0.4958901915707544,Moderate,2025-12-28
+Tamil Nadu,Thanjavur,Cholera,0.46952699007122456,Moderate,2025-12-28
+Tamil Nadu,Thanjavur,Dengue,0.6599011840155508,High,2025-12-28
+Tamil Nadu,Thanjavur,Influenza,0.36794177417514407,Moderate,2025-12-28
+Tamil Nadu,Thanjavur,Malaria,0.9234502218786874,Critical,2025-12-28
+Tamil Nadu,Thanjavur,Typhoid,0.5550461720453514,High,2025-12-28
+Tamil Nadu,Theni,Cholera,0.45323304098215433,Moderate,2025-12-28
+Tamil Nadu,Theni,Dengue,0.28304275683534746,Moderate,2025-12-28
+Tamil Nadu,Theni,Influenza,0.3708276029218833,Moderate,2025-12-28
+Tamil Nadu,Theni,Malaria,0.22793096248626898,Moderate,2025-12-28
+Tamil Nadu,Theni,Typhoid,0.8793693451472124,Critical,2025-12-28
+Tamil Nadu,Thoothukudi,Cholera,0.6643629432248382,High,2025-12-28
+Tamil Nadu,Thoothukudi,Dengue,0.9403976897998628,Critical,2025-12-28
+Tamil Nadu,Thoothukudi,Influenza,0.9239281593574736,Critical,2025-12-28
+Tamil Nadu,Thoothukudi,Malaria,0.5459024177359111,High,2025-12-28
+Tamil Nadu,Thoothukudi,Typhoid,0.9081215242582261,Critical,2025-12-28
+Tamil Nadu,Tiruchirappalli,Cholera,0.9523689882347499,Critical,2025-12-28
+Tamil Nadu,Tiruchirappalli,Dengue,0.5818990084387475,High,2025-12-28
+Tamil Nadu,Tiruchirappalli,Influenza,1.0,Critical,2025-12-28
+Tamil Nadu,Tiruchirappalli,Malaria,0.8345288395762149,Critical,2025-12-28
+Tamil Nadu,Tiruchirappalli,Typhoid,0.2858485479992964,Moderate,2025-12-28
+Tamil Nadu,Tirunelveli,Cholera,0.997323296513263,Critical,2025-12-28
+Tamil Nadu,Tirunelveli,Dengue,0.5093497134775278,High,2025-12-28
+Tamil Nadu,Tirunelveli,Influenza,0.7381598364023344,High,2025-12-28
+Tamil Nadu,Tirunelveli,Malaria,0.5490902043870448,High,2025-12-28
+Tamil Nadu,Tirunelveli,Typhoid,0.7322747957022382,High,2025-12-28
+Tamil Nadu,Tirupattur,Cholera,0.5243427674109201,High,2025-12-28
+Tamil Nadu,Tirupattur,Dengue,0.4099473394656574,Moderate,2025-12-28
+Tamil Nadu,Tirupattur,Influenza,0.9719506190497517,Critical,2025-12-28
+Tamil Nadu,Tirupattur,Malaria,0.3275757362039853,Moderate,2025-12-28
+Tamil Nadu,Tirupattur,Typhoid,0.5749841228440673,High,2025-12-28
+Tamil Nadu,Tiruppur,Cholera,0.9034462224651791,Critical,2025-12-28
+Tamil Nadu,Tiruppur,Dengue,0.8239001055975461,Critical,2025-12-28
+Tamil Nadu,Tiruppur,Influenza,0.5174063216286457,High,2025-12-28
+Tamil Nadu,Tiruppur,Malaria,0.4875923461214564,Moderate,2025-12-28
+Tamil Nadu,Tiruppur,Typhoid,0.8032854893367615,Critical,2025-12-28
+Tamil Nadu,Tiruvallur,Cholera,0.776820121507237,Critical,2025-12-28
+Tamil Nadu,Tiruvallur,Dengue,0.6483980306820498,High,2025-12-28
+Tamil Nadu,Tiruvallur,Influenza,0.4920177313343673,Moderate,2025-12-28
+Tamil Nadu,Tiruvallur,Malaria,0.7265779983274749,High,2025-12-28
+Tamil Nadu,Tiruvallur,Typhoid,0.21305006378344046,Moderate,2025-12-28
+Tamil Nadu,Tiruvannamalai,Cholera,0.5539902847018509,High,2025-12-28
+Tamil Nadu,Tiruvannamalai,Dengue,0.19831083573548722,Low,2025-12-28
+Tamil Nadu,Tiruvannamalai,Influenza,0.8580138586217906,Critical,2025-12-28
+Tamil Nadu,Tiruvannamalai,Malaria,0.5009820062931123,High,2025-12-28
+Tamil Nadu,Tiruvannamalai,Typhoid,0.7062299182520557,High,2025-12-28
+Tamil Nadu,Vellore,Cholera,0.9869645396439818,Critical,2025-12-28
+Tamil Nadu,Vellore,Dengue,0.5613094983127007,High,2025-12-28
+Tamil Nadu,Vellore,Influenza,0.35670109034355146,Moderate,2025-12-28
+Tamil Nadu,Vellore,Malaria,0.4459230610740361,Moderate,2025-12-28
+Tamil Nadu,Vellore,Typhoid,0.5185166025170058,High,2025-12-28
+Tamil Nadu,Villupuram,Cholera,0.4227321074324234,Moderate,2025-12-28
+Tamil Nadu,Villupuram,Dengue,0.3048760800994699,Moderate,2025-12-28
+Tamil Nadu,Villupuram,Influenza,0.8679964607619277,Critical,2025-12-28
+Tamil Nadu,Villupuram,Malaria,0.6838851633266875,High,2025-12-28
+Tamil Nadu,Villupuram,Typhoid,0.9525622126689087,Critical,2025-12-28
+Tamil Nadu,Virudhunagar,Cholera,0.6553204486278833,High,2025-12-28
+Tamil Nadu,Virudhunagar,Dengue,0.8587863142663213,Critical,2025-12-28
+Tamil Nadu,Virudhunagar,Influenza,0.42212000801623095,Moderate,2025-12-28
+Tamil Nadu,Virudhunagar,Malaria,0.9344068743498634,Critical,2025-12-28
+Tamil Nadu,Virudhunagar,Typhoid,0.5072078661403286,High,2025-12-28
+Telangana,Adilabad,Cholera,0.11811969755431184,Low,2025-12-28
+Telangana,Adilabad,Dengue,0.15896466323186598,Low,2025-12-28
+Telangana,Adilabad,Influenza,0.3044252884289168,Moderate,2025-12-28
+Telangana,Adilabad,Malaria,0.35210950418198883,Moderate,2025-12-28
+Telangana,Adilabad,Typhoid,0.26872074509250854,Moderate,2025-12-28
+Telangana,Asifabad,Cholera,0.3465790165741188,Moderate,2025-12-28
+Telangana,Asifabad,Dengue,0.10654427616966042,Low,2025-12-28
+Telangana,Asifabad,Influenza,0.1382459010199269,Low,2025-12-28
+Telangana,Asifabad,Malaria,0.11051422572203148,Low,2025-12-28
+Telangana,Asifabad,Typhoid,0.10204989297830842,Low,2025-12-28
+Telangana,Bhadradri Kothagudem,Cholera,0.2972457316331861,Moderate,2025-12-28
+Telangana,Bhadradri Kothagudem,Dengue,0.25441319832858145,Moderate,2025-12-28
+Telangana,Bhadradri Kothagudem,Influenza,0.1074393982244295,Low,2025-12-28
+Telangana,Bhadradri Kothagudem,Malaria,0.2562044795321423,Moderate,2025-12-28
+Telangana,Bhadradri Kothagudem,Typhoid,0.1673213739398536,Low,2025-12-28
+Telangana,Hanamkonda,Cholera,0.10201438569455185,Low,2025-12-28
+Telangana,Hanamkonda,Dengue,0.2512468968181164,Moderate,2025-12-28
+Telangana,Hanamkonda,Influenza,0.2639164983997151,Moderate,2025-12-28
+Telangana,Hanamkonda,Malaria,0.10294038742562006,Low,2025-12-28
+Telangana,Hanamkonda,Typhoid,0.26287189594458577,Moderate,2025-12-28
+Telangana,Hyderabad,Cholera,0.4853267855787776,Moderate,2025-12-28
+Telangana,Hyderabad,Dengue,0.12134447669677298,Low,2025-12-28
+Telangana,Hyderabad,Influenza,0.27504145510157785,Moderate,2025-12-28
+Telangana,Hyderabad,Malaria,0.28569381104993563,Moderate,2025-12-28
+Telangana,Hyderabad,Typhoid,0.13278087458239465,Low,2025-12-28
+Telangana,Jagtial,Cholera,0.4255168456654599,Moderate,2025-12-28
+Telangana,Jagtial,Dengue,0.3189872728486304,Moderate,2025-12-28
+Telangana,Jagtial,Influenza,0.20241802487998325,Moderate,2025-12-28
+Telangana,Jagtial,Malaria,0.10246258757062605,Low,2025-12-28
+Telangana,Jagtial,Typhoid,0.3643479366598533,Moderate,2025-12-28
+Telangana,Jangaon,Cholera,0.11353523282691921,Low,2025-12-28
+Telangana,Jangaon,Dengue,0.11037760071859952,Low,2025-12-28
+Telangana,Jangaon,Influenza,0.2533144481712458,Moderate,2025-12-28
+Telangana,Jangaon,Malaria,0.17212867338731783,Low,2025-12-28
+Telangana,Jangaon,Typhoid,0.29647415747111255,Moderate,2025-12-28
+Telangana,Jayashankar Bhupalpally,Cholera,0.2548894318198204,Moderate,2025-12-28
+Telangana,Jayashankar Bhupalpally,Dengue,0.32045202144034085,Moderate,2025-12-28
+Telangana,Jayashankar Bhupalpally,Influenza,0.10627330391690973,Low,2025-12-28
+Telangana,Jayashankar Bhupalpally,Malaria,0.4195837215489987,Moderate,2025-12-28
+Telangana,Jayashankar Bhupalpally,Typhoid,0.1131973556695698,Low,2025-12-28
+Telangana,Jogulamba Gadwal,Cholera,0.25139179682559065,Moderate,2025-12-28
+Telangana,Jogulamba Gadwal,Dengue,0.4256997427142557,Moderate,2025-12-28
+Telangana,Jogulamba Gadwal,Influenza,0.10951871320961916,Low,2025-12-28
+Telangana,Jogulamba Gadwal,Malaria,0.2852270468016302,Moderate,2025-12-28
+Telangana,Jogulamba Gadwal,Typhoid,0.15972225324028566,Low,2025-12-28
+Telangana,Kamareddy,Cholera,0.25449696561946344,Moderate,2025-12-28
+Telangana,Kamareddy,Dengue,0.10586322660557153,Low,2025-12-28
+Telangana,Kamareddy,Influenza,0.26384482076968196,Moderate,2025-12-28
+Telangana,Kamareddy,Malaria,0.1028960093775762,Low,2025-12-28
+Telangana,Kamareddy,Typhoid,0.25416288119127495,Moderate,2025-12-28
+Telangana,Karimnagar,Cholera,0.2603388477028493,Moderate,2025-12-28
+Telangana,Karimnagar,Dengue,0.19293694075358658,Low,2025-12-28
+Telangana,Karimnagar,Influenza,0.26305176462200264,Moderate,2025-12-28
+Telangana,Karimnagar,Malaria,0.2740729835580098,Moderate,2025-12-28
+Telangana,Karimnagar,Typhoid,0.10614119143877965,Low,2025-12-28
+Telangana,Khammam,Cholera,0.2672192980056309,Moderate,2025-12-28
+Telangana,Khammam,Dengue,0.12156033617149872,Low,2025-12-28
+Telangana,Khammam,Influenza,0.3452091771082463,Moderate,2025-12-28
+Telangana,Khammam,Malaria,0.41747559729769135,Moderate,2025-12-28
+Telangana,Khammam,Typhoid,0.1513148525605902,Low,2025-12-28
+Telangana,Mahabubabad,Cholera,0.11404178539649801,Low,2025-12-28
+Telangana,Mahabubabad,Dengue,0.10357438441546118,Low,2025-12-28
+Telangana,Mahabubabad,Influenza,0.1741537866583911,Low,2025-12-28
+Telangana,Mahabubabad,Malaria,0.37058138046882605,Moderate,2025-12-28
+Telangana,Mahabubabad,Typhoid,0.10434486900560846,Low,2025-12-28
+Telangana,Mahabubnagar,Cholera,0.10647486427082242,Low,2025-12-28
+Telangana,Mahabubnagar,Dengue,0.25629609510734386,Moderate,2025-12-28
+Telangana,Mahabubnagar,Influenza,0.1176090427699126,Low,2025-12-28
+Telangana,Mahabubnagar,Malaria,0.2559898488892801,Moderate,2025-12-28
+Telangana,Mahabubnagar,Typhoid,0.10640615535621027,Low,2025-12-28
+Telangana,Mancherial,Cholera,0.12818206181060857,Low,2025-12-28
+Telangana,Mancherial,Dengue,0.10514506820276827,Low,2025-12-28
+Telangana,Mancherial,Influenza,0.25218550501870396,Moderate,2025-12-28
+Telangana,Mancherial,Malaria,0.2627296056859322,Moderate,2025-12-28
+Telangana,Mancherial,Typhoid,0.26009472206554446,Moderate,2025-12-28
+Telangana,Medak,Cholera,0.10254131608954518,Low,2025-12-28
+Telangana,Medak,Dengue,0.25472409099386073,Moderate,2025-12-28
+Telangana,Medak,Influenza,0.6536125590995542,High,2025-12-28
+Telangana,Medak,Malaria,0.11609364690630705,Low,2025-12-28
+Telangana,Medak,Typhoid,0.11362336404627564,Low,2025-12-28
+Telangana,Medchal-Malkajgiri,Cholera,0.13799342253213756,Low,2025-12-28
+Telangana,Medchal-Malkajgiri,Dengue,0.12229658244487754,Low,2025-12-28
+Telangana,Medchal-Malkajgiri,Influenza,0.4392818941724521,Moderate,2025-12-28
+Telangana,Medchal-Malkajgiri,Malaria,0.15537604587727266,Low,2025-12-28
+Telangana,Medchal-Malkajgiri,Typhoid,0.11284346442491748,Low,2025-12-28
+Telangana,Mulugu,Cholera,0.10683418357623528,Low,2025-12-28
+Telangana,Mulugu,Dengue,0.1311241456225422,Low,2025-12-28
+Telangana,Mulugu,Influenza,0.261689973200673,Moderate,2025-12-28
+Telangana,Mulugu,Malaria,0.12861211127381034,Low,2025-12-28
+Telangana,Mulugu,Typhoid,0.15639671071672578,Low,2025-12-28
+Telangana,Nagarkurnool,Cholera,0.10587472292170179,Low,2025-12-28
+Telangana,Nagarkurnool,Dengue,0.25460618556505005,Moderate,2025-12-28
+Telangana,Nagarkurnool,Influenza,0.12737208032356273,Low,2025-12-28
+Telangana,Nagarkurnool,Malaria,0.23645580069280497,Moderate,2025-12-28
+Telangana,Nagarkurnool,Typhoid,0.3811580677887486,Moderate,2025-12-28
+Telangana,Nalgonda,Cholera,0.31448704550043627,Moderate,2025-12-28
+Telangana,Nalgonda,Dengue,0.16244800573834017,Low,2025-12-28
+Telangana,Nalgonda,Influenza,0.2607012999912122,Moderate,2025-12-28
+Telangana,Nalgonda,Malaria,0.2765657021351172,Moderate,2025-12-28
+Telangana,Nalgonda,Typhoid,0.11776649959130905,Low,2025-12-28
+Telangana,Narayanpet,Cholera,0.16308206108576687,Low,2025-12-28
+Telangana,Narayanpet,Dengue,0.10135987346029815,Low,2025-12-28
+Telangana,Narayanpet,Influenza,0.2211096351756146,Moderate,2025-12-28
+Telangana,Narayanpet,Malaria,0.3745228562541302,Moderate,2025-12-28
+Telangana,Narayanpet,Typhoid,0.10947958118692674,Low,2025-12-28
+Telangana,Nirmal,Cholera,0.2741854106035909,Moderate,2025-12-28
+Telangana,Nirmal,Dengue,0.10579563392293068,Low,2025-12-28
+Telangana,Nirmal,Influenza,0.1060133584141829,Low,2025-12-28
+Telangana,Nirmal,Malaria,0.25251755955808064,Moderate,2025-12-28
+Telangana,Nirmal,Typhoid,0.27771690120610093,Moderate,2025-12-28
+Telangana,Nizamabad,Cholera,0.2828056144846427,Moderate,2025-12-28
+Telangana,Nizamabad,Dengue,0.10614837751847714,Low,2025-12-28
+Telangana,Nizamabad,Influenza,0.25313679149421886,Moderate,2025-12-28
+Telangana,Nizamabad,Malaria,0.25622074674786827,Moderate,2025-12-28
+Telangana,Nizamabad,Typhoid,0.14029065887083922,Low,2025-12-28
+Telangana,Peddapalli,Cholera,0.3178946650302382,Moderate,2025-12-28
+Telangana,Peddapalli,Dengue,0.25153798981164643,Moderate,2025-12-28
+Telangana,Peddapalli,Influenza,0.3320075426393285,Moderate,2025-12-28
+Telangana,Peddapalli,Malaria,0.21958361517082897,Moderate,2025-12-28
+Telangana,Peddapalli,Typhoid,0.12330159922944885,Low,2025-12-28
+Telangana,Rajanna Sircilla,Cholera,0.14768820678029929,Low,2025-12-28
+Telangana,Rajanna Sircilla,Dengue,0.26032541127415615,Moderate,2025-12-28
+Telangana,Rajanna Sircilla,Influenza,0.2979859044472706,Moderate,2025-12-28
+Telangana,Rajanna Sircilla,Malaria,0.1082939973640983,Low,2025-12-28
+Telangana,Rajanna Sircilla,Typhoid,0.21498476219669804,Moderate,2025-12-28
+Telangana,Rangareddy,Cholera,0.1173255671147391,Low,2025-12-28
+Telangana,Rangareddy,Dengue,0.18386950581728528,Low,2025-12-28
+Telangana,Rangareddy,Influenza,0.10777663443463945,Low,2025-12-28
+Telangana,Rangareddy,Malaria,0.1625308045563354,Low,2025-12-28
+Telangana,Rangareddy,Typhoid,0.3781739471148634,Moderate,2025-12-28
+Telangana,Sangareddy,Cholera,0.1344709636406779,Low,2025-12-28
+Telangana,Sangareddy,Dengue,0.10110335548520366,Low,2025-12-28
+Telangana,Sangareddy,Influenza,0.29168459647551204,Moderate,2025-12-28
+Telangana,Sangareddy,Malaria,0.2696991972449919,Moderate,2025-12-28
+Telangana,Sangareddy,Typhoid,0.27082722176104224,Moderate,2025-12-28
+Telangana,Siddipet,Cholera,0.2649025153074982,Moderate,2025-12-28
+Telangana,Siddipet,Dengue,0.152909577366815,Low,2025-12-28
+Telangana,Siddipet,Influenza,0.10180609217925399,Low,2025-12-28
+Telangana,Siddipet,Malaria,0.10353252166472635,Low,2025-12-28
+Telangana,Siddipet,Typhoid,0.2744318568489349,Moderate,2025-12-28
+Telangana,Suryapet,Cholera,0.2556182067893889,Moderate,2025-12-28
+Telangana,Suryapet,Dengue,0.10320506355143003,Low,2025-12-28
+Telangana,Suryapet,Influenza,0.25280154689488255,Moderate,2025-12-28
+Telangana,Suryapet,Malaria,0.17059145694406805,Low,2025-12-28
+Telangana,Suryapet,Typhoid,0.10720391207240575,Low,2025-12-28
+Telangana,Vikarabad,Cholera,0.2547240134548765,Moderate,2025-12-28
+Telangana,Vikarabad,Dengue,0.2626643630284834,Moderate,2025-12-28
+Telangana,Vikarabad,Influenza,0.10875478053599243,Low,2025-12-28
+Telangana,Vikarabad,Malaria,0.18696961857350813,Low,2025-12-28
+Telangana,Vikarabad,Typhoid,0.2543028476142691,Moderate,2025-12-28
+Telangana,Wanaparthy,Cholera,0.13175512171146161,Low,2025-12-28
+Telangana,Wanaparthy,Dengue,0.13389295271865131,Low,2025-12-28
+Telangana,Wanaparthy,Influenza,0.12112482152721339,Low,2025-12-28
+Telangana,Wanaparthy,Malaria,0.10283117041106725,Low,2025-12-28
+Telangana,Wanaparthy,Typhoid,0.10219026343099878,Low,2025-12-28
+Telangana,Warangal,Cholera,0.19319682457078566,Low,2025-12-28
+Telangana,Warangal,Dengue,0.24969215022079155,Moderate,2025-12-28
+Telangana,Warangal,Influenza,0.11284328880174606,Low,2025-12-28
+Telangana,Warangal,Malaria,0.10528470087041387,Low,2025-12-28
+Telangana,Warangal,Typhoid,0.26979493390230225,Moderate,2025-12-28
+Telangana,Yadadri Bhuvanagiri,Cholera,0.19287253357226902,Low,2025-12-28
+Telangana,Yadadri Bhuvanagiri,Dengue,0.10931799882495394,Low,2025-12-28
+Telangana,Yadadri Bhuvanagiri,Influenza,0.10339894640460555,Low,2025-12-28
+Telangana,Yadadri Bhuvanagiri,Malaria,0.3568400418281651,Moderate,2025-12-28
+Telangana,Yadadri Bhuvanagiri,Typhoid,0.2553814428771891,Moderate,2025-12-28

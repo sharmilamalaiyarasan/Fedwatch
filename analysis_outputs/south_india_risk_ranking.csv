@@ -1,0 +1,19 @@
+state,district,disease,predicted_outbreak_probability,risk_level
+Kerala,Ernakulam,Dengue,0.6214920804786588,High Risk
+Karnataka,Ballari,Dengue,0.0,Low Risk
+Karnataka,Kolar,Malaria,0.0,Low Risk
+Karnataka,Koppal,Dengue,0.0,Low Risk
+Karnataka,Mysuru,Cholera,0.0,Low Risk
+Karnataka,Mandya,Cholera,0.0,Low Risk
+Karnataka,Raichur,Dengue,0.0,Low Risk
+Kerala,Alappuzha,Cholera,0.0,Low Risk
+Kerala,Ernakulam,Malaria,0.0,Low Risk
+Kerala,Ernakulam,Typhoid,0.0,Low Risk
+Kerala,Kannur,Dengue,0.0,Low Risk
+Kerala,Kottayam,Dengue,0.0,Low Risk
+Kerala,Kozhikode,Dengue,0.0,Low Risk
+Kerala,Malappuram,Dengue,0.0,Low Risk
+Kerala,Palakkad,Dengue,0.0,Low Risk
+Kerala,Pathanamthit,Dengue,0.0,Low Risk
+Kerala,Pathanamthitt,Dengue,0.0,Low Risk
+Kerala,Thrissur,Dengue,0.0,Low Risk

@@ -1,0 +1,13 @@
+flwr>=1.7.0
+torch
+opacus
+pandas
+numpy
+fastapi
+uvicorn
+scikit-learn
+requests
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptography]
+apscheduler
